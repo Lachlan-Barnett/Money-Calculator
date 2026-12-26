@@ -1,0 +1,9 @@
+# Saved balances and results: personal, never upload
+Calculations/
+
+# PyInstaller output
+build/
+dist/
+
+__pycache__/
+*.pyc
