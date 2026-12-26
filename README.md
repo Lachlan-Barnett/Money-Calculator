@@ -13,3 +13,7 @@ Small Python calculators, each as a terminal version and a windowed (tkinter) ap
 Run one with `python MoneyCalculatorApp.py`. The `.spec` files are for building `.exe` versions with PyInstaller, for example `pyinstaller MoneyCalculatorApp.spec`.
 
 Saved calculations go in a `Calculations` folder, which isn't uploaded.
+
+## Ready-made Windows apps
+
+The `apps` folder has an `.exe` of each calculator, so you don't need Python to run them. Windows may warn you the first time because they aren't signed.
